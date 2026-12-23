@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 暖沙米金 (#D6B99B -> #EFE0C9) -->
+    <path android:pathData="M54,24 C66.8,24 75.5,33.2 75.5,45.2 C75.5,56.1 66.3,63.9 60.4,69.0 C59.6,69.7 58.6,70.1 57.5,70.1 L50.5,70.1 C49.4,70.1 48.4,69.7 47.6,69.0 C41.7,63.9 32.5,56.1 32.5,45.2 C32.5,33.2 41.2,24 54,24 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="54"
+                android:endY="71"
+                android:startX="54"
+                android:startY="24"
+                android:type="linear">
+                <item android:color="#FFD6B99B" android:offset="0" />
+                <item android:color="#FFEFE0C9" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <path android:pathData="M49.6,74.2 L58.4,74.2 C59.4,74.2 60.2,75.1 60.0,76.1 L59.0,81.4 C58.8,82.4 58.0,83.1 57.0,83.1 L51.0,83.1 C50.0,83.1 49.2,82.4 49.0,81.4 L48.0,76.1 C47.8,75.1 48.6,74.2 49.6,74.2 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="54"
+                android:endY="83.1"
+                android:startX="54"
+                android:startY="74.2"
+                android:type="linear">
+                <item android:color="#FFE2CBAF" android:offset="0" />
+                <item android:color="#FFEFE0C9" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>
